@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JustSalvin</title>
+<meta name="description" content="I make things. All my links in one place.">
+<meta property="og:title" content="JustSalvin">
+<meta property="og:description" content="I make things.">
+<meta property="og:image" content="https://justsalvin.github.io/avatar.jpg">
+<meta property="og:type" content="profile">
+<meta name="theme-color" content="#0a0b0d">
+<link rel="icon" href="avatar.jpg">
+<style>
+  :root {
+    --bg: #0a0b0d;
+    --panel: #171b23;
+    --panel-hover: #1f2531;
+    --line: #262c38;
+    --text: #eef0f3;
+    --text-2: #b4bac5;
+    --accent: #8fb1ff;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: grid;
+    place-items: center;
+    padding: 48px 16px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.4;
+  }
+  main { width: 100%; max-width: 420px; text-align: center; }
+  img {
+    width: 112px;
+    height: 112px;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 20px;
+    border: 1px solid var(--line);
+  }
+  h1 {
+    margin: 0;
+    font-size: 1.75rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  p { margin: 6px 0 32px; color: var(--text-2); font-size: 1.0625rem; }
+  ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+  a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px 20px;
+    border-radius: 14px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 600;
+    text-align: left;
+    transition: background-color .15s ease, border-color .15s ease;
+  }
+  a small { display: block; margin-top: 2px; color: var(--text-2); font-weight: 400; font-size: .875rem; }
+  a::after { content: "\2197"; color: var(--accent); font-size: 1.125rem; flex: none; }
+  a:hover { background: var(--panel-hover); border-color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) { a { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <img src="avatar.jpg" alt="JustSalvin logo" width="112" height="112">
+  <h1>JustSalvin</h1>
+  <p>I make things.</p>
+  <ul>
+    <li><a href="https://www.youtube.com/@JustSalvin" rel="me"><span>YouTube<small>Videos</small></span></a></li>
+    <li><a href="https://github.com/JustSalvin" rel="me"><span>GitHub<small>Code and project files</small></span></a></li>
+    <li><a href="https://makerworld.com/en/@JustSalvin" rel="me"><span>MakerWorld<small>3D models</small></span></a></li>
+  </ul>
+</main>
+</body>
+</html>
